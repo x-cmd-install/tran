@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2390,
       "digest": null,
-      "download_count": 62,
+      "download_count": 63,
       "created_at": "2022-08-04T01:57:37Z",
       "updated_at": "2022-08-04T01:57:37Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/checksums.txt"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12778037,
       "digest": null,
-      "download_count": 2987,
+      "download_count": 2988,
       "created_at": "2022-08-04T01:57:25Z",
       "updated_at": "2022-08-04T01:57:26Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_linux_v0.1.43_amd64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 13120302,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2022-08-04T01:57:34Z",
       "updated_at": "2022-08-04T01:57:35Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_v0.1.43_amd64.deb"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 12146680,
       "digest": null,
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2022-08-04T01:57:35Z",
       "updated_at": "2022-08-04T01:57:36Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_v0.1.43_arm64.rpm"
