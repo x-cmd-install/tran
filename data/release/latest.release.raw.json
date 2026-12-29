@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12327645,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2022-08-04T01:57:24Z",
       "updated_at": "2022-08-04T01:57:25Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_freebsd_v0.1.43_386.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 11795059,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2022-08-04T01:57:29Z",
       "updated_at": "2022-08-04T01:57:29Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_freebsd_v0.1.43_arm64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12778037,
       "digest": null,
-      "download_count": 3035,
+      "download_count": 3037,
       "created_at": "2022-08-04T01:57:25Z",
       "updated_at": "2022-08-04T01:57:26Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_linux_v0.1.43_amd64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 13120302,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2022-08-04T01:57:34Z",
       "updated_at": "2022-08-04T01:57:35Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_v0.1.43_amd64.deb"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 12875318,
       "digest": null,
-      "download_count": 385,
+      "download_count": 387,
       "created_at": "2022-08-04T01:57:29Z",
       "updated_at": "2022-08-04T01:57:30Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_windows_v0.1.43_amd64.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 11952033,
       "digest": null,
-      "download_count": 38,
+      "download_count": 40,
       "created_at": "2022-08-04T01:57:29Z",
       "updated_at": "2022-08-04T01:57:30Z",
       "browser_download_url": "https://github.com/abdfnx/tran/releases/download/v0.1.43/tran_windows_v0.1.43_arm64.zip"
